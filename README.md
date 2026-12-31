@@ -1,10 +1,19 @@
+    
 <div align="center">
-    <h1>Hello, I'm Robert! 👋</h1>
-    <p>
-Let's make some cool gadgets. </p>
-    <p>Currently working on my first open-source contribution.
-    </p>
-    <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=git,kubernetes,docker,nodejs,python,vim,linux,aws,gcp,typescript,tailwindcss,react&perline=6" />
-    </a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Hi+I'm+Robert+;Hello+World!+;alt+f4="Typing SVG" />
+  </a>
 </div>
+<break>
+    
+</break>
+    <p>
+Let's make some cool gadgets. 
+</p> 📈
+    <p>Currently working on my first open-source application.
+    </p>
+
+
+
+
+
